@@ -1,0 +1,86 @@
+Page Title: Gary Yong – Projects
+Description: Selected projects by Gary Yong showcasing practical experience and problem solving.​
+
+Section: Projects
+Title: Projects
+
+Summary: Highlight your best work aligned with your target roles.
+
+Project: Ask Gary – Personal AI Career Chatbot
+Tech stack: FastAPI, Python, OpenAI, Vanilla JavaScript, AWS EC2, AWS S3.
+
+Built a retrieval‑augmented AI chatbot, Ask Gary, that answers career questions using information from resume, LinkedIn, hobbies, and projects.​
+
+Uses a FastAPI backend with vector search and OpenAI models.​
+
+Integrated as a dedicated page on a personal website with a lightweight JavaScript frontend.​
+
+Deployed on AWS (EC2 for backend, S3 for static site) with logging, evaluation, and troubleshooting workflows.​
+
+Tags: AI chatbot, retrieval‑augmented generation (RAG), Python, OpenAI API, AWS EC2, AWS S3.
+
+Project: Lunar – Crypto Portfolio Builder
+Context: 4th year design (capstone) project.​
+
+Led a team of five as project manager and UI/UX designer to deliver a deployed crypto portfolio management web platform.​
+
+Managed seven stakeholders through three design revisions, seven feedback sessions, and bi‑weekly retrospectives.​
+
+Conducted needs analysis via user surveys and interviews, and designed end‑to‑end user journeys.​
+
+Assets: live demo, proposal deck, and project report linked from the project card.​
+
+Tags: capstone project, product management, team leadership, user research, crypto.
+
+Project: Personal Website & Portfolio Platform
+Tech stack: HTML, CSS, JavaScript, responsive design, AWS S3, Route 53.​
+
+Designed and built a multi‑page personal website with sections for projects, experience, skills, blog, and contact.​
+
+Implemented dark/light theme, scroll‑reveal animations, and mobile navigation drawer for an app‑like experience.​
+
+Deployed on AWS S3 with a custom domain and HTTPS; content is structured so new projects and posts are easy to add.​
+
+Tags: portfolio website, responsive UI, dark/light mode, CSS animations, front‑end architecture, AWS S3.
+
+Project: Rideshare Service Platform
+Built a ridesharing app for students to find safe, low‑cost rides with potential cost savings up to 600 percent.​
+
+Interviewed drivers and riders to define system requirements and the minimum viable product.​
+
+Identified cost, safety, and efficiency issues in existing rideshare solutions through market research.​
+
+Tags: project management, market analysis, user research, product ideation.
+
+Project: Pallet Tracking Automation Project
+Organization context: Loblaw Companies Limited; tech: JavaScript, Bluetooth Low Energy, IoT.​
+
+Built an automatic data delivery application in JavaScript that connects to Bluetooth LE beacons and IoT gateways.​
+
+Improved pallet tracking by removing manual data entry and reducing human error via an automated IoT tracking system.​
+
+Performed on‑site tests and presented results to logistics leadership, earning approval for further integration.​
+
+Tags: IoT, Bluetooth LE, JavaScript, automation, logistics.
+
+Project: Product Authentication Blockchain Platform
+Context: Accenture Liquid Studio; timeframe Sept 2019 – Dec 2019; tech: blockchain, AWS.​
+
+Worked on a blockchain‑based platform that authenticated products and communicated project milestones in clear, business‑oriented language for senior leaders.​
+
+Operated within a 12‑week Agile Scrum roadmap with user testing and continuous integration pipelines on AWS.​
+
+Delivered a client‑ready product with documentation used by senior consultants and industry leaders across multiple regions.​
+
+Tags: blockchain, AWS, Agile/Scrum, product delivery, consulting.
+
+Project: ERP Process Automation Tool
+Context: internship project, July 2017 – Aug 2017; tech: Excel VBA, process automation.​
+
+Analyzed transaction processing workflows using process analysis and time studies to find major inefficiencies.​
+
+Built an Excel VBA automation tool that reduced weekly transaction processing from about 4 hours to roughly 15 minutes.​
+
+Designed a user‑centric UI with validation rules and iterated using feedback to improve reliability and ease of use.​
+
+Tags: process automation, Excel VBA, operations, UI/UX.

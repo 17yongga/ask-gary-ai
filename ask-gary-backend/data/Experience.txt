@@ -1,0 +1,120 @@
+**Page Title:** Gary Yong – Experience  
+**Description:** Professional experience of Gary Yong: roles, achievements, and impact. 
+
+## Section: Experience
+
+**Header:**  
+- Title: Experience  
+- Summary: Roles, internships, and notable work.
+
+***
+
+## Role: Implementation Consultant, Capco
+
+- Organization: Capco  
+- Title: Implementation Consultant  
+- Dates: Sept 2021 – Present  
+- Location: Toronto, ON  
+
+### Engagement 1 – Business Systems Analyst, Tier‑1 Global Bank (CCaaS Migration)
+
+- Conducted detailed current‑state analysis of a legacy contact center solution via workshops to identify operational and customer experience pain points.   
+- Led requirements gathering for a contact‑center‑as‑a‑service (CCaaS) migration program, collaborating with stakeholders on business needs and technical specifications.   
+- Created more than 10 future‑state user journeys to describe the desired customer experience and contact interaction management. 
+
+### Engagement 2 – Business Analyst, Leading Canadian Bank (Digital Transformation)
+
+- Performed capability analysis to support digital transformation across front, middle, and back‑office systems.   
+- Led over 30 workshops with subject matter experts to document current‑state system architecture, including capabilities, limitations, and key integration points.   
+- Worked with technical and business stakeholders to develop a future‑state system architecture diagram. 
+
+### Engagement 3 – Cutover Team, Tier‑1 Global Bank (Major Bank Merger)
+
+- Led end‑to‑end requirements gathering for cutover runbooks across 13 workstreams, aligning senior stakeholders and subject matter experts on deliverables and timelines.   
+- Facilitated cross‑functional discussions to map customer‑impact scenarios, mitigate risks, and improve operational readiness for edge cases.   
+- Ran three live rehearsals to strengthen business‑team readiness and incident response. 
+
+### Engagement 4 – Business Analyst, Tier‑1 Canadian Commercial Bank (Reconciliation Automation)
+
+- Analyzed 15 reconciliation processes and proposed automation solutions projected to save over 5,000 hours annually.   
+- Facilitated client workshops to build reconciliation process diagrams that surfaced bottlenecks.   
+- Compiled business requirements for the technology team to implement the proposed automations. 
+
+### Engagement 5 – Business Systems Analyst, Leading Canadian Wealth Management Firm (Middle Office Digitization)
+
+- Reviewed more than 3,000 defect resolution records and led process improvement work across five teams to optimize defect reporting.   
+- Analyzed release defects and prepared client‑facing presentations to keep stakeholders updated on risks and progress.   
+- Streamlined release defect review and reporting by building JIRA dashboards and documenting details in Confluence. 
+
+### Engagement 6 – E2E Process Analyst, Tier‑1 Global Bank (Wealth Management Platform Transformation)
+
+- Created detailed business process flows in Visio to show future‑state system capabilities and reveal requirement gaps.   
+- Led requirements definition between client and vendor through workshops and review sessions, refining more than 10 customer and account maintenance process flows. 
+
+***
+
+## Role: Project Management Intern, PepsiCo Foods Canada
+
+- Organization: PepsiCo Foods Canada  
+- Title: Project Management Intern  
+- Dates: Jan 2021 – April 2021  
+- Location: Toronto, ON  
+
+- Coordinated updates and feedback with more than 10 stakeholders across three cross‑functional projects in an agile environment.   
+- Drove strategic UI improvements for the marketing team that contributed to a 30% monthly sales increase for the e‑commerce store.   
+- Led causal impact analysis for a social media campaign and proposed a new data‑driven strategy that produced a 20% sales lift. 
+
+***
+
+## Role: Product Management Intern, Electro Source Inc.
+
+- Organization: Electro Source Inc.  
+- Title: Product Management Intern  
+- Dates: June 2020 – Aug 2020  
+- Location: Toronto, ON  
+
+- Owned the MVP of a remote work collaboration platform for software and hardware hybrid design teams.   
+- Defined the MVP roadmap, prioritized features, and proposed a delivery timeline to turn the concept into a demonstrable product.   
+- Interviewed and demoed to more than 10 clients to keep core product features aligned with user needs.   
+- Implemented Scrum ceremonies such as stand‑ups, planning, and retrospectives to keep a fully remote team moving consistently.   
+- Led a cross‑functional team to complete MVP functionality in four two‑week sprints with high‑quality deliverables. 
+
+***
+
+## Role: Software Engineering Intern, Accenture
+
+- Organization: Accenture  
+- Title: Software Engineering Intern  
+- Dates: Sept 2019 – Dec 2019  
+- Location: Toronto, ON  
+
+- Built an application using Hyperledger Fabric blockchain and RFID to authenticate luxury apparel.   
+- Designed and implemented intuitive UI and UX with React Native to improve usability and user satisfaction.   
+- Architected an authentication framework with AWS Cognito and IAM to maintain application security. 
+
+***
+
+## Role: Supply Chain Logistics Analyst, Loblaw Companies Limited
+
+- Organization: Loblaw Companies Limited  
+- Title: Supply Chain Logistics Analyst  
+- Dates: Jan 2019 – Apr 2019  
+- Location: Brampton, ON  
+
+- Analyzed time studies and logistics expense reports to identify a recurring million‑dollar loss in pallet tracking procedures.   
+- Proposed an automated data delivery system using IoT devices that could save over 1 million dollars annually in logistics costs.   
+- Defined system requirements via stakeholder interviews and outlined a roadmap from design to implementation.   
+- Delivered an on‑site tested prototype to senior managers in under three months, earning approval for further integration. 
+
+***
+
+## Role: Automation Specialist, PureLiving China
+
+- Organization: PureLiving China  
+- Title: Automation Specialist  
+- Dates: May 2018 – Aug 2018  
+- Location: Shanghai, China  
+
+- Analyzed inefficient transaction sorting processes and proposed an automation solution to the department lead.   
+- Built an Excel widget using VBA that increased transaction processing and sorting efficiency by roughly 1600%.   
+- Partnered with the sales team to help complete sales orders totaling about 800,000 dollars.
